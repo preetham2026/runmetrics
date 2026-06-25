@@ -1,0 +1,10 @@
+.env
+venv/
+data/
+__pycache__/
+*.pyc
+*.csv
+*.json
+get_token.py
+debug_strava.py
+check_s3.py
